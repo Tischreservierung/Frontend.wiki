@@ -1,1 +1,0 @@
-[Sonarqube](https://student.cloud.htl-leonding.ac.at/j.krist/sonarqube/dashboard?id=Frontend)
